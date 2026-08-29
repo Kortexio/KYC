@@ -7,7 +7,7 @@ Posts KYC release notes to LinkedIn (personal or organization URN).
 ```powershell
 $env:RELEASE_TAG = "v0.0.1-beta"
 $env:RELEASE_BODY = "First public beta."
-$env:REPO_URL = "https://github.com/vitorcastro78/KYC"
+$env:REPO_URL = "https://github.com/Kortexio/KYC"
 $env:DRY_RUN = "true"
 $env:LINKEDIN_PERSON_URN = "urn:li:person:…"
 dotnet run --project tools/linkedin-announcer -- post
